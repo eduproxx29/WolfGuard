@@ -1,0 +1,6 @@
+name: WolfGuard
+version: 1.0
+main: com.eduproxx.wolfguard.WolfGuard
+api-version: '1.21'
+author: EDUPROXX29
+description: Lobos con 2 cofres, roles (Escudo/Lanza/Poción), sinergia de manada y llamado con hueso.
